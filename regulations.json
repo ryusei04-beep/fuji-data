@@ -1,0 +1,174 @@
+{
+  "dataAsOf": "2026-06-12",
+  "season": 2026,
+  "yamanashi": {
+    "routeName": "吉田ルート",
+    "routeNameEn": "Yoshida Trail",
+    "openPeriod": {
+      "from": "2026-07-01",
+      "to": "2026-09-10"
+    },
+    "fee": {
+      "amount": 4000,
+      "currency": "JPY",
+      "note": "山小屋宿泊者含む",
+      "noteEn": "Including hut-stay guests"
+    },
+    "gateClosure": {
+      "closeTime": "14:00",
+      "reopenTime": "03:00",
+      "note": "山小屋宿泊者は除く",
+      "noteEn": "Excludes hut-stay guests"
+    },
+    "dailyLimit": {
+      "count": 4000,
+      "note": "山小屋宿泊者除く",
+      "noteEn": "Excludes hut-stay guests"
+    },
+    "equipmentCheck": {
+      "required": true,
+      "items": ["防寒具", "上下セパレート雨具", "登山靴"],
+      "itemsEn": ["Insulating layer", "Separate top/bottom rain gear", "Hiking boots"],
+      "location": "五合目",
+      "locationEn": "5th Station"
+    },
+    "eLearning": {
+      "required": false
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "通行予約システムで予約",
+        "titleEn": "Make a reservation",
+        "detail": "富士登山オフィシャルサイトから予約システムへ進む",
+        "detailEn": "Go to the reservation system from the official Mt. Fuji climbing website",
+        "url": "https://www.fujisan-climb.jp/"
+      },
+      {
+        "order": 2,
+        "title": "通行料 4,000円 を決済",
+        "titleEn": "Pay the ¥4,000 fee",
+        "detail": "クレジットカード等でオンライン決済する",
+        "detailEn": "Pay online by credit card or other accepted method",
+        "url": null
+      },
+      {
+        "order": 3,
+        "title": "予約完了メールのQRコードを保存",
+        "titleEn": "Save the QR code from your confirmation email",
+        "detail": "メール内のQRコードをスクリーンショットまたはこのアプリの「入山証QR保管」で保存する",
+        "detailEn": "Save the QR code from your email as a screenshot or use this app's Entry Pass feature",
+        "url": null
+      },
+      {
+        "order": 4,
+        "title": "五合目ゲートでQRコードを提示",
+        "titleEn": "Show the QR code at the 5th Station gate",
+        "detail": "ゲートのスタッフにQRコードを提示して入山する",
+        "detailEn": "Show the QR code to staff at the gate to enter the trail",
+        "url": null
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "富士登山オフィシャルサイト",
+        "labelEn": "Mt. Fuji Climbing Official Site",
+        "url": "https://www.fujisan-climb.jp/"
+      },
+      {
+        "label": "山梨県 規制情報",
+        "labelEn": "Yamanashi Prefecture Regulation Info",
+        "url": "https://www.pref.yamanashi.jp/fujisan/annzenn/documents/r8fujitozan.html"
+      }
+    ]
+  },
+  "shizuoka": {
+    "routeNames": ["富士宮ルート", "御殿場ルート", "須走ルート"],
+    "routeNamesEn": ["Fujinomiya Trail", "Gotemba Trail", "Subashiri Trail"],
+    "openPeriods": [
+      {
+        "route": "須走ルート",
+        "routeEn": "Subashiri Trail",
+        "from": "2026-07-01",
+        "to": "2026-09-10"
+      },
+      {
+        "route": "富士宮ルート・御殿場ルート",
+        "routeEn": "Fujinomiya Trail & Gotemba Trail",
+        "from": "2026-07-10",
+        "to": "2026-09-10"
+      }
+    ],
+    "fee": {
+      "amount": 4000,
+      "currency": "JPY",
+      "note": null,
+      "noteEn": null
+    },
+    "nightRestriction": {
+      "note": "14:00〜翌3:00 の入山は山小屋宿泊が必須",
+      "noteEn": "Entering between 14:00 and 03:00 requires a hut reservation"
+    },
+    "eLearning": {
+      "required": true,
+      "platform": "FUJI NAVI",
+      "platformUrl": "https://fujisan223registration.com",
+      "note": "FUJI NAVI 内でeラーニング受講・富士山テスト合格後に入山証QRを取得",
+      "noteEn": "Complete the e-learning and Mt. Fuji test on FUJI NAVI to obtain your entry QR code"
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "FUJI NAVI に登録",
+        "titleEn": "Register on FUJI NAVI",
+        "detail": "静岡県の公式事前登録サービス FUJI NAVI でアカウントを作成する（受付: 2026-05-08 10:00〜）",
+        "detailEn": "Create an account on FUJI NAVI, Shizuoka Prefecture's official pre-registration service (open from 2026-05-08 10:00)",
+        "url": "https://fujisan223registration.com"
+      },
+      {
+        "order": 2,
+        "title": "eラーニング受講＋富士山テストに合格",
+        "titleEn": "Complete e-learning and pass the Mt. Fuji test",
+        "detail": "FUJI NAVI 内のeラーニングを受講し、富士山テストに合格する（義務）",
+        "detailEn": "Complete the e-learning course and pass the Mt. Fuji test within FUJI NAVI (mandatory)",
+        "url": "https://fujisan223registration.com"
+      },
+      {
+        "order": 3,
+        "title": "入山料 4,000円 を納付",
+        "titleEn": "Pay the ¥4,000 entry fee",
+        "detail": "FUJI NAVI でオンライン決済する",
+        "detailEn": "Pay online through FUJI NAVI",
+        "url": "https://fujisan223registration.com"
+      },
+      {
+        "order": 4,
+        "title": "入山証QRを保存",
+        "titleEn": "Save your entry QR code",
+        "detail": "発行された入山証QRをスクリーンショットまたはこのアプリの「入山証QR保管」で保存する",
+        "detailEn": "Save the issued entry QR as a screenshot or use this app's Entry Pass feature",
+        "url": null
+      },
+      {
+        "order": 5,
+        "title": "五合目でQRを提示",
+        "titleEn": "Show the QR code at the 5th Station",
+        "detail": "スタッフに入山証QRを提示して入山する",
+        "detailEn": "Show the entry QR code to staff to access the trail",
+        "url": null
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "FUJI NAVI（事前登録）",
+        "labelEn": "FUJI NAVI (Pre-registration)",
+        "url": "https://fujisan223registration.com"
+      },
+      {
+        "label": "静岡県 規制情報",
+        "labelEn": "Shizuoka Prefecture Regulation Info",
+        "url": "https://www.pref.shizuoka.jp/kankosports/kanko/mtfuji/1002809/1072062.html"
+      }
+    ]
+  }
+}
